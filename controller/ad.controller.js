@@ -3,6 +3,8 @@ const prisma = new PrismaClient();
 
 // DELETE /api/ads/:id
 exports.deleteAd = async (req, res) => {
+  console.log("jkhdfkshdf");
+  
   const adId = parseInt(req.params.id, 10);
   const userId = req.userId;
   try {
