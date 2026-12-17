@@ -22,9 +22,12 @@ jobs:
         run: npm ci
 
       - name: Lancer les tests
-        run: npm test -- --verbose --json --outputFile=test-results.json
+        run: |
+          npx prisma generate
+          npm test -- --verbose --json --outputFile=test-results.json
 
       - name: Archiver les résultats
+        if: always()
         uses: actions/upload-artifact@v4
         with:
           name: resultats-tests-back
