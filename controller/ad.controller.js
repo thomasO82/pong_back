@@ -4,7 +4,7 @@ const prisma = new PrismaClient();
 // DELETE /api/ads/:id
 exports.deleteAd = async (req, res) => {
   
-  console.log("coucou");
+  console.log("coucou les chi");
   
 
   const adId = parseInt(req.params.id, 10);
