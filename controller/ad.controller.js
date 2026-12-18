@@ -6,6 +6,7 @@ exports.deleteAd = async (req, res) => {
   
   console.log("coucou");
   
+
   const adId = parseInt(req.params.id, 10);
   const userId = req.userId;
   try {
